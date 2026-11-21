@@ -20,7 +20,7 @@
     }
   },
   "command": {
-    "operation": "test",
+    "operation": "build",
     "arguments": {
       "exclude": "",
       "threads": 1

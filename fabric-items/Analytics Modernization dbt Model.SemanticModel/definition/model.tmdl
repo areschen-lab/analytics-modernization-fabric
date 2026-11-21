@@ -19,4 +19,5 @@ ref table dim_seller
 ref table fact_order_items
 ref table fact_orders
 ref table MeasureTable
+ref table fact_order_daily_snapshot
 
